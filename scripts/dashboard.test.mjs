@@ -1,7 +1,7 @@
 import { readFile } from 'node:fs/promises'
 import assert from 'node:assert/strict'
 import { test } from 'node:test'
-import { cleanExport, prepareDashboard } from '../scripts/prepare-dashboard.mjs'
+import { cleanExport, prepareDashboard } from './prepare-dashboard.mjs'
 import { allFilters, comparePoints, contextGroup, filterObservations, formatTime, neutral, summarize } from '../src/dashboard/model.ts'
 import { EVENT_NAME } from '../src/observations.ts'
 
